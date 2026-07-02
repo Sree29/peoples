@@ -125,10 +125,16 @@
                     <div class="menu-backdrop"></div>
                     <div class="close-btn">X</div>
                     <nav class="menu-box">
-                        <div class="nav-logo" style="padding: 20px;">
-                            <h4 style="margin:0; font-weight:800; color:#F16E22;"><span
-                                    style="color:#BF2026;">People's</span> Urban Nidhi</h4>
+                        <div class="nav-logo">
+                            <a href="index.html"><img src="assets/images/logo_peoples.png" alt="" /></a>
                         </div>
+                        <style>
+                            .nav-logo img {
+                                width: 150px;
+                                /* Adjust as needed */
+                                height: auto;
+                            }
+                        </style>
                         <div class="menu-outer">
                             <div class="collapse navbar-collapse show clearfix" id="navbarSupportedContent">
                                 <ul class="navigation clearfix">
@@ -172,8 +178,9 @@
                 <div class="popup-inner">
                     <div class="upper-box">
                         <figure class="logo-box">
-                            <h4 style="margin:0; font-weight:800; color:#F16E22;"><span
-                                    style="color:#BF2026;">People's</span> Urban Nidhi</h4>
+
+                            <a href="index.html"><img src="assets/images/logo_peoples.png" alt="" /></a>
+
                         </figure>
                         <div class="close-search"><span class="fa-solid fa-xmark"></span></div>
                     </div>
@@ -212,10 +219,20 @@
                             .banner_image img {
                                 width: 100%;
                                 height: 500px;
-                                /* Change as needed */
                                 object-fit: cover;
                                 border-radius: 20px;
-                                /* Optional */
+                            }
+
+                            @media (max-width: 767px) {
+                                .banner_image img {
+                                    height: 300px;
+                                }
+                            }
+
+                            @media (max-width: 480px) {
+                                .banner_image img {
+                                    height: 200px;
+                                }
                             }
                         </style>
                     </div>
@@ -380,16 +397,81 @@
                 }
 
                 @media (max-width: 767px) {
+                    .feature_image_block {
+                        padding-left: 50px !important;
+                        margin-top: 30px;
+                    }
+
+                    .feature_image_block .icon_box_one {
+                        display: block !important;
+                        position: absolute !important;
+                        left: 5px !important;
+                        top: 40px !important;
+                        width: 55px !important;
+                        height: 55px !important;
+                        line-height: 55px !important;
+                        font-size: 26px !important;
+                    }
+
+                    .feature_image_block .icon_box_two {
+                        display: block !important;
+                        position: absolute !important;
+                        left: 5px !important;
+                        bottom: 40px !important;
+                        top: auto !important;
+                        width: 75px !important;
+                        height: 75px !important;
+                        line-height: 75px !important;
+                        font-size: 30px !important;
+                    }
+
+                    .feature_image_block .feture_image img {
+                        width: 100%;
+                        height: auto;
+                        display: block;
+                    }
+
                     .chart_image_five {
-                        width: 150px;
-                        height: 180px;
+                        position: absolute !important;
+                        top: 20px !important;
+                        right: -25px !important;
+                        left: auto !important;
+                        bottom: auto !important;
+                        width: 150px !important;
+                        height: auto !important;
+                    }
+
+                    .chart_image_five img {
+                        width: 100% !important;
+                        height: auto !important;
                     }
                 }
 
                 @media (max-width: 480px) {
+                    .feature_image_block {
+                        padding-left: 40px !important;
+                    }
+
+                    .feature_image_block .icon_box_one {
+                        width: 45px !important;
+                        height: 45px !important;
+                        line-height: 45px !important;
+                        font-size: 22px !important;
+                        top: 30px !important;
+                    }
+
+                    .feature_image_block .icon_box_two {
+                        width: 60px !important;
+                        height: 60px !important;
+                        line-height: 60px !important;
+                        font-size: 26px !important;
+                        bottom: 30px !important;
+                    }
+
                     .chart_image_five {
-                        width: 120px;
-                        height: 150px;
+                        width: 110px !important;
+                        right: -15px !important;
+                        top: 15px !important;
                     }
                 }
             </style>
